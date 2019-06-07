@@ -1,0 +1,10 @@
+## DandrumStone
+[[https://github.com/DoubleJarvis/SpicetifyThemes/blob/master/images/SpicetifyDanDrumStone.png|alt=DanDrumStone theme]]
+## DandrumStoneNew
+[[https://github.com/DoubleJarvis/SpicetifyThemes/blob/master/images/SpicetifyDanDrumStoneNew.png|alt=DanDrumStoneNew theme]]
+## JarvisBot
+[[https://github.com/DoubleJarvis/SpicetifyThemes/blob/master/images/SpicetifyJarvisBot.png|alt=JarvisBot theme]]
+## TychoAwake
+[[https://github.com/DoubleJarvis/SpicetifyThemes/blob/master/images/SpicetifyTychoAwake.png|alt=TychoAwake theme]]
+## WintergatanBlueprint
+[[https://github.com/DoubleJarvis/SpicetifyThemes/blob/master/images/SpicetifyWintergatanBlueprint.png|alt=WintergatanBlueprint theme]]
